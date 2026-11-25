@@ -1,4 +1,4 @@
-// Le pied de site, commun à mes sites (Paré, Baluchon, Avec Dieu, Veilleuse, BioVibraLyon) : ce fichier et
+// Le pied de site, commun à mes sites (Paré, Zou Baluchon, Avec Dieu, Veilleuse, BioVibraLyon) : ce fichier et
 // pied-de-site.css se recopient tels quels ; chaque site n'écrit que son contenu et ses couleurs (ici pied-pare.js et
 // pied-pare.css). Sans dépendance : il marche avec Vite, Astro ou React. Maquette : .scratch/pied-de-site/maquette.html.
 // La page garde dans son <footer data-pied-de-site> les liens légaux, pour qui n'a pas JavaScript.
@@ -16,7 +16,7 @@ const COMMUN = {
   ],
   applications: [
     { texte: 'Paré', href: 'https://urgence.biovibralyon.fr/' },
-    { texte: 'Baluchon', href: 'https://baluchon.biovibralyon.fr/' },
+    { texte: 'Zou Baluchon', href: 'https://zoubaluchon.biovibralyon.fr/' },
     { texte: 'Attablés', href: 'https://attables.biovibralyon.fr/' },
   ],
 };
